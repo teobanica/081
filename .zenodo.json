@@ -1,0 +1,26 @@
+{
+  "title": "Affine homogeneous spaces: differential geometry",
+  "description": "<p>Preprint (64 pages, PDF and LaTeX source) with Python code and output for 63 numerical checks. This is the second paper in a series on affine homogeneous spaces.</p><p>We survey the differential geometry of homogeneous spaces of compact quantum groups and prove new results on affine homogeneous spaces. We transport tangent vectors, construct invariant Laplacians and describe a connection on the space of base points. Under a spanning assumption, we give a differential criterion for an affine orbit to be the full quotient by its stabilizer.</p><p>On free Grassmannians we construct a Laplacian whose second positive eigenvalue determines the rank up to complementation. We classify invariant operators of finite order at a point on free rectangular orbits, compute isometry groups of free frames and study curvature under twisting.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Universit\u00e9",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "Chat 6.3"
+    }
+  ],
+  "keywords": [
+    "noncommutative differential geometry",
+    "compact quantum groups",
+    "affine homogeneous spaces",
+    "invariant Laplacians",
+    "quantum Hopf fibration",
+    "free Grassmannians",
+    "quantum isometry groups",
+    "curvature"
+  ]
+}
